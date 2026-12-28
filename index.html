@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#123a5c">
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="のぶおくん">
+<title>やっちゃえ、のぶおくん</title>
+<meta name="claude:search" content="海岸のゴミを拾いながら迷惑集団とたたかう、ドット絵のベルトスクロール格闘アクションゲーム。画面の十字キーとボタン、またはキーボードで操作する。1980年代の家庭用ゲーム機風の2Dブラウザゲームの試作版。">
+  <script type="module" crossorigin src="./assets/index-B7sYD1tE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BnYEFSxV.css">
+</head>
+<body>
+<div id="app">
+  <main id="screen">
+    <canvas id="cv"></canvas>
+    <div id="hud" hidden>
+      <div class="l">
+        <div class="row"><b>HP</b><span class="bar hp"><i id="hpbar"></i></span><span id="hpnum"></span></div>
+        <div class="row"><b>必殺</b><span class="bar sp"><i id="spbar"></i></span><span id="spnum"></span></div>
+      </div>
+      <div class="r">
+        <div>スコア <span id="score"></span></div>
+        <div>のこり 敵<span id="foes"></span> ゴミ<span id="trash"></span></div>
+      </div>
+      <div id="boss" hidden><span id="bossname"></span><span class="bar bs"><i id="bossbar"></i></span></div>
+    </div>
+    <div id="hint" hidden></div>
+    <div id="pops"></div>
+    <div id="overlay"></div>
+  </main>
+  <section id="ctl" aria-label="コントローラー">
+    <div id="pad" aria-label="十字キー"><i class="u"></i><i class="d"></i><i class="l"></i><i class="r"></i><i class="c"></i></div>
+    <div id="mid">
+      <button data-act="skim" id="skim"><small>前の敵を一掃</small><span>スキムボード</span></button>
+      <button id="pause">ポーズ</button>
+      <p id="tip">スマホを横向きにすると、もっと遊びやすくなります</p>
+    </div>
+    <div id="btns">
+      <button data-act="special" class="sp">必殺技</button><button data-act="pick" class="pk">回収</button>
+      <button data-act="throw" class="th">アイテム</button><button data-act="jump" class="jp">ジャンプ</button>
+      <button data-act="punch" class="pn">パンチ</button><button data-act="kick" class="kk">キック</button>
+    </div>
+  </section>
+</div>
+</body>
+</html>
