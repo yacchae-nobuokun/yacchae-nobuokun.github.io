@@ -14,12 +14,12 @@
  "theme_color": "#123a5c",
  "icons": [
   {
-   "src": "icon.png",
+   "src": "icon-title.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-title-512.png",
    "sizes": "512x512",
    "type": "image/png"
   }
